@@ -10,3 +10,6 @@ Tech stack and reasons for choosing them
   - TanStack Query: For data fetching and caching
   - Axios: For making HTTP request easily
   - Zustand: For managing global state
+
+- Environment:
+  - Docker: For work in exact environment (use for development)
