@@ -14,35 +14,60 @@ function RouteComponent() {
       <div className="flex w-full flex-col items-center p-4 pt-5">
         <HeaderSection />
 
-        <div className="mt-20 flex max-w-170 flex-col items-center gap-4 p-4 text-center">
-          <h1 className="text-[clamp(1.5rem,5vw,2.1rem)] font-medium">
-            Check and try out my Machine Learning free open source model
-          </h1>
-          <p className="font-sub text-foreground-secondary max-w-100 text-center text-sm">
-            You guys can download a model,check the code, and see how it works
-            from the documentaton.
-          </p>
-        </div>
+        <main className="flex w-full flex-col items-center">
+          <section
+            aria-labelledby="hero-heading"
+            className="mt-20 flex max-w-170 flex-col items-center gap-4 p-4 text-center"
+          >
+            <h1
+              id="hero-heading"
+              className="text-[clamp(1.5rem,5vw,2.1rem)] font-medium"
+            >
+              Check and try out my free open-source Machine Learning models
+            </h1>
+            <p className="font-sub text-foreground-secondary max-w-100 text-center text-sm">
+              You can download a model, check the code, and see how it works
+              from the documentation.
+            </p>
+          </section>
 
-        <div className="mt-30 flex w-full max-w-250 flex-col items-center gap-5">
-          <p className="font-sub">Model Algorithms</p>
-          <div className="grid w-full grid-cols-2 gap-4 min-[900px]:grid-cols-3">
-            <div className="h-80 flex-1 bg-gray-400"></div>
-            <div className="h-80 flex-1 bg-gray-400"></div>
-            <div className="h-80 flex-1 bg-gray-400"></div>
-          </div>
-        </div>
+          <section
+            aria-labelledby="algorithms-heading"
+            className="mt-30 flex w-full max-w-250 flex-col items-center gap-5"
+          >
+            <h2 id="algorithms-heading" className="font-sub">
+              Model Algorithms
+            </h2>
+
+            {/* just ingore it for now */}
+            <div className="grid w-full grid-cols-2 gap-4 min-[900px]:grid-cols-3">
+              <div className="h-80 flex-1 bg-gray-400"></div>
+              <div className="h-80 flex-1 bg-gray-400"></div>
+              <div className="h-80 flex-1 bg-gray-400"></div>
+            </div>
+            {/*  ======= */}
+          </section>
+        </main>
       </div>
 
       {/* footer */}
       <FooterSection />
 
       {/* shadow */}
-      <div className="bg-background pointer-events-none absolute bottom-40 -z-1 h-150 w-[150%] justify-center rounded-[50%] blur-2xl" />
-      <div className="bg-background pointer-events-none absolute bottom-0 -z-1 h-140 w-[90%] justify-center rounded-[50%] blur-3xl" />
+      <div
+        aria-hidden="true"
+        className="bg-background pointer-events-none absolute bottom-40 -z-1 h-150 w-[150%] justify-center rounded-[50%] blur-2xl"
+      />
+      <div
+        aria-hidden="true"
+        className="bg-background pointer-events-none absolute bottom-0 -z-1 h-140 w-[90%] justify-center rounded-[50%] blur-3xl"
+      />
 
       {/* dot grid container */}
-      <div className="bg-background-grid-dots absolute bottom-0 -z-10 h-90 w-full bg-[radial-gradient(var(--dot)_1.5px,transparent_1.5px)] bg-size-[24px_24px] bg-center" />
+      <div
+        aria-hidden="true"
+        className="bg-background-grid-dots absolute bottom-0 -z-10 h-90 w-full bg-[radial-gradient(var(--dot)_1.5px,transparent_1.5px)] bg-size-[24px_24px] bg-center"
+      />
     </div>
   );
 }
