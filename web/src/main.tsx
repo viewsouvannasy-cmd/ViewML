@@ -9,6 +9,7 @@ import "./index.css";
 
 const router = createRouter({
   routeTree,
+  scrollRestoration: true,
   context: { queryClient },
   defaultPreload: "intent",
   defaultPreloadStaleTime: 0, // let Query manage caching

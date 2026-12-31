@@ -1,7 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 
 // components
-import { HeaderSection } from "../components/index/HeaderSection";
+import HeaderSection from "../components/index/HeaderSection";
+import FooterSection from "../components/index/FooterSection";
 
 export const Route = createFileRoute("/")({
   component: RouteComponent,
@@ -18,8 +19,8 @@ function RouteComponent() {
             Check and try out my Machine Learning free open source model
           </h1>
           <p className="font-sub text-foreground-secondary max-w-100 text-center text-sm">
-            You guys can download a model, see the code and see how model work
-            by the docs of the model
+            You guys can download a model,check the code, and see how it works
+            from the documentaton.
           </p>
         </div>
 
@@ -34,10 +35,11 @@ function RouteComponent() {
       </div>
 
       {/* footer */}
-      <div className="mt-10 w-full border p-4"></div>
+      <FooterSection />
 
       {/* shadow */}
-      <div className="to-background pointer-events-none absolute bottom-15 -z-1 h-120 w-[150%] justify-center rounded-[50%] bg-linear-to-t from-transparent to-20% blur-3xl"></div>
+      <div className="pointer-events-none absolute bottom-20 -z-1 h-100 w-[150%] justify-center rounded-[50%] bg-linear-to-t from-transparent to-white to-20% blur-3xl" />
+      <div className="pointer-events-none absolute bottom-0 -z-1 h-140 w-[90%] justify-center rounded-[50%] bg-white blur-3xl" />
 
       {/* dot grid container */}
       <div className="absolute bottom-0 -z-10 h-90 w-full bg-[#f7f7f7] bg-[radial-gradient(#bdbdbd_1.5px,transparent_1.5px)] bg-size-[24px_24px] bg-center"></div>

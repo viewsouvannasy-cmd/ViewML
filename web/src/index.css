@@ -8,6 +8,7 @@
 
 :root {
   --background: #ffffff;
+  --background-secondary: #dbdbdb;
 
   --accent: #1e3a8a;
 
@@ -15,11 +16,13 @@
 
   --foreground: #000;
   --foreground-secondary: #3d3d3d;
+  --foreground-muted: #aaaaaa;
   --foreground-inverse: #fff;
 }
 
 @theme inline {
   --color-background: var(--background);
+  --color-background-secondary: var(--background-secondary);
 
   --color-border: var(--border);
 
@@ -28,6 +31,7 @@
   /* ===== text ====== */
   --color-foreground: var(--foreground);
   --color-foreground-secondary: var(--foreground-secondary);
+  --color-foreground-muted: var(--foreground-muted);
   --color-foreground-inverse: var(--foreground-inverse);
 
   /* ===== font ====== */
