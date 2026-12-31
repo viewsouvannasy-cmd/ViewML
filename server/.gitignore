@@ -1,0 +1,6 @@
+
+.venv 
+.env 
+
+# mac
+.DS_Store
