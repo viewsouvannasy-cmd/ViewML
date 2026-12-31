@@ -6,8 +6,29 @@
   box-sizing: border-box;
 }
 
+/* add animation when change the theme */
+html.theme-transition,
+html.theme-transition *,
+html.theme-transition *::before,
+html.theme-transition *::after,
+html.theme-transition input::placeholder,
+html.theme-transition textarea::selection {
+  transition-property:
+    background-color, color, border-color, fill, stroke, text-decoration-color,
+    caret-color, outline-color, box-shadow, opacity !important;
+  transition-duration: 0.3s !important;
+  transition-timing-function: ease !important;
+  transition-delay: 0s !important;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
   --background: #ffffff;
+  --background-secondary: #dbdbdb;
+
+  --background-grid-dots: #f7f7f7;
+  --dot: #bdbdbd;
 
   --accent: #1e3a8a;
 
@@ -15,11 +36,34 @@
 
   --foreground: #000;
   --foreground-secondary: #3d3d3d;
+  --foreground-muted: #aaaaaa;
   --foreground-inverse: #fff;
+}
+
+/* dark model */
+.dark {
+  --background: #111111;
+  --background-secondary: #3d3d3d;
+
+  --background-grid-dots: #141414;
+  --dot: #333;
+
+  --accent: #1e3a8a;
+
+  --border: #4e4e4e;
+
+  --foreground: #ffffff;
+  --foreground-secondary: #b7b7b7;
+  --foreground-muted: #707070;
+  --foreground-inverse: #000;
 }
 
 @theme inline {
   --color-background: var(--background);
+  --color-background-secondary: var(--background-secondary);
+
+  --color-background-grid-dots: var(--background-grid-dots);
+  --color-dot: var(--dot);
 
   --color-border: var(--border);
 
@@ -28,10 +72,19 @@
   /* ===== text ====== */
   --color-foreground: var(--foreground);
   --color-foreground-secondary: var(--foreground-secondary);
+  --color-foreground-muted: var(--foreground-muted);
   --color-foreground-inverse: var(--foreground-inverse);
 
   /* ===== font ====== */
   --font-sub: "Kumbh Sans", sans-serif;
+}
+
+.theme-button {
+  @apply flex size-8 cursor-pointer items-center justify-center transition-colors duration-150 [&_svg]:fill-current [&_svg_*]:fill-current;
+}
+
+.theme-button:hover {
+  @apply text-foreground;
 }
 
 body {
