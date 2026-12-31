@@ -1,6 +1,6 @@
 import type { IconStaticType } from "../../../../types/common";
 
-export function WorldIcon({
+export default function WorldIcon({
   size = 24,
   color = "currentColor",
   strokeWidth = 2.8,

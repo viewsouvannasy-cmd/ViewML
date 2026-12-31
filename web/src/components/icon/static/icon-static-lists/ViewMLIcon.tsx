@@ -1,6 +1,6 @@
 import type { IconStaticType } from "../../../../types/common";
 
-export function ViewMLIcon({
+export default function ViewMLIcon({
   size = 24,
   color = "currentColor",
   ...props

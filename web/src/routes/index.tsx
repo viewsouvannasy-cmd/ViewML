@@ -38,11 +38,11 @@ function RouteComponent() {
       <FooterSection />
 
       {/* shadow */}
-      <div className="pointer-events-none absolute bottom-20 -z-1 h-100 w-[150%] justify-center rounded-[50%] bg-linear-to-t from-transparent to-white to-20% blur-3xl" />
-      <div className="pointer-events-none absolute bottom-0 -z-1 h-140 w-[90%] justify-center rounded-[50%] bg-white blur-3xl" />
+      <div className="bg-background pointer-events-none absolute bottom-40 -z-1 h-150 w-[150%] justify-center rounded-[50%] blur-2xl" />
+      <div className="bg-background pointer-events-none absolute bottom-0 -z-1 h-140 w-[90%] justify-center rounded-[50%] blur-3xl" />
 
       {/* dot grid container */}
-      <div className="absolute bottom-0 -z-10 h-90 w-full bg-[#f7f7f7] bg-[radial-gradient(#bdbdbd_1.5px,transparent_1.5px)] bg-size-[24px_24px] bg-center"></div>
+      <div className="bg-background-grid-dots absolute bottom-0 -z-10 h-90 w-full bg-[radial-gradient(var(--dot)_1.5px,transparent_1.5px)] bg-size-[24px_24px] bg-center" />
     </div>
   );
 }
