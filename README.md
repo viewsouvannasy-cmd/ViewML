@@ -1,6 +1,6 @@
 # ViewML
 
-This project is the place where I push my Machine Learning model to. so you can feel free to use it or download or you can even clone this repo then make a place for your ML model.
+This project is the place where I push my Machine Learning model on. so you can feel free to use it or download and find out how it work
 
 ## Key Features
 
